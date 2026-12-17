@@ -19,7 +19,6 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # Needed only for the default HACS list, not for a custom repository.
-          # Remove each once it is in place: repo description + topics (repo settings),
-          # LICENSE (owner's choice), brand icon (home-assistant/brands PR).
-          ignore: brands description topics license
+          # Repo description + topics are repo settings the owner sets by hand;
+          # remove them from this list once they are in place.
+          ignore: description topics
