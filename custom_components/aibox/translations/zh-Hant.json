@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "連接助手盒子",
+        "description": "輸入助手盒子後台（設定 > Home Assistant）顯示的綁定碼。",
+        "data": {
+          "connector_url": "助手盒子服務網址",
+          "code": "綁定碼"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "綁定碼錯誤或已過期，請到後台重新產生。",
+      "too_many_attempts": "嘗試太多次，請 10 分鐘後再試。",
+      "cannot_connect": "連不到助手盒子服務。",
+      "insecure_url": "服務網址必須是 https://（只有本機可用 http://）。",
+      "bad_response": "助手盒子服務回應異常。"
+    },
+    "abort": {
+      "already_configured": "這個家庭已經連接過，已更新連線。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "助手盒子可以使用的裝置",
+        "description": "只有這裡勾選的實體，助手盒子才看得到。門鎖、車庫門、保全一定要先口頭確認才會執行。",
+        "data": {
+          "exposed_entities": "公開的實體"
+        }
+      }
+    }
+  }
+}

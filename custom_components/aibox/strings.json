@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to AI Box",
+        "description": "Enter the binding code shown in the AI Box console (Settings > Home Assistant).",
+        "data": {
+          "connector_url": "AI Box connector URL",
+          "code": "Binding code"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "The code is wrong or has expired. Get a new one in the AI Box console.",
+      "too_many_attempts": "Too many attempts. Wait 10 minutes and try again.",
+      "cannot_connect": "Cannot reach the AI Box connector.",
+      "insecure_url": "The connector URL must start with https:// (http:// only for localhost).",
+      "bad_response": "The AI Box connector sent an unexpected reply."
+    },
+    "abort": {
+      "already_configured": "This household is already connected; the connection was renewed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Devices AI Box can use",
+        "description": "Only the entities you pick here are visible to AI Box. Locks, garage doors and alarms always need a spoken confirmation.",
+        "data": {
+          "exposed_entities": "Exposed entities"
+        }
+      }
+    }
+  }
+}

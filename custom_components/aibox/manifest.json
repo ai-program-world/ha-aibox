@@ -1,0 +1,15 @@
+{
+  "domain": "aibox",
+  "name": "AI Box 助手盒子",
+  "codeowners": [
+    "@james-code-hash"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/ai-program-world/ha-aibox",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "requirements": [],
+  "version": "0.1.0",
+  "issue_tracker": "https://github.com/ai-program-world/ha-aibox/issues"
+}

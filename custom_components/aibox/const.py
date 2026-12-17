@@ -1,0 +1,10 @@
+"""Constants for the AI Box integration."""
+
+DOMAIN = "aibox"
+CONF_CONNECTOR_URL = "connector_url"
+CONF_CODE = "code"
+CONF_TOKEN = "token"
+CONF_TUNNEL_URL = "tunnel_url"
+CONF_HOUSEHOLD_ID = "household_id"
+CONF_EXPOSED = "exposed_entities"
+DEFAULT_CONNECTOR_URL = "https://home.aibox.example"
