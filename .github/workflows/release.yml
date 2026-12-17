@@ -1,0 +1,29 @@
+name: Release
+
+# Publishes a GitHub release (and tag) v<version> whenever main carries a
+# manifest version that has no release yet. HACS offers these releases as updates.
+on:
+  push:
+    branches: [main]
+    paths: [custom_components/aibox/manifest.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release if missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version custom_components/aibox/manifest.json)
+          tag="v${version}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists"; exit 0
+          fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title "$tag" \
+            --notes "AI Box 助手盒子 Home Assistant integration ${version}. 安裝與設定見 README。"
