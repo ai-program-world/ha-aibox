@@ -9,7 +9,7 @@
   "documentation": "https://github.com/ai-program-world/ha-aibox",
   "integration_type": "service",
   "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/ai-program-world/ha-aibox/issues",
   "requirements": [],
-  "version": "0.1.0",
-  "issue_tracker": "https://github.com/ai-program-world/ha-aibox/issues"
+  "version": "0.1.0"
 }
