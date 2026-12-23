@@ -22,7 +22,7 @@ HA 主動連到助手盒子服務（WebSocket），**不用開 port、不用外�
 
 這個 repo 由 [ai-program-world/assistance](https://github.com/ai-program-world/assistance) 的
 `integrations/ha-aibox/` 同步發佈；程式修改、測試與設計文件都在那邊
-（`docs/components/ha-aibox.md`、`docs/architecture/ha-tunnel.md`）。
+（`docs/reference/components/ha-aibox.md`、`docs/reference/architecture/ha-tunnel.md`）。
 
 ---
 

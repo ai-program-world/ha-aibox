@@ -1,6 +1,6 @@
 """Tunnel to the AI Box home connector, independent of Home Assistant (unit-testable).
 
-Protocol: docs/architecture/ha-tunnel.md in the assistance repo. This module must not
+Protocol: docs/reference/architecture/ha-tunnel.md in the assistance repo. This module must not
 import homeassistant or use relative imports; __init__.py adapts it to HA.
 """
 
